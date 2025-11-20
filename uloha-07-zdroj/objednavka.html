@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Objednávka</title>
+<link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+<link href="styly.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container-fluid">
+	<div class="row">
+		<div class="col-xl-10">
+
+<header>
+	<h1>Objednávka</h1>
+</header>
+
+<nav class="navbar navbar-expand-sm">
+	<a class="navbar-brand" href="#"><img src="obrazky/pizza.png" width="40" height="40" alt="brand"></a>
+	<button class="navbar-toggler btn btn-outline-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#navigacia">
+		<span class="navbar-toggler-icon"></span>
+	</button>
+	<div class="collapse navbar-collapse" id="navigacia">
+		<ul class="navbar-nav">
+			<li class="nav-item"><a href="index.html" class="nav-link">index</a></li>
+			<li class="nav-item"><a href="ponuka.html" class="nav-link">ponuka</a></li>
+			<li class="nav-item"><a href="objednavka.html" class="nav-link">objednávka</a></li>
+			<li class="nav-item"><a href="kontakt.html" class="nav-link">kontakt</a></li>
+		</ul>
+	</div>
+</nav>
+
+<section>
+    <form>
+        <fieldset>
+            <legend>Kontaktné údaje</legend>
+
+            <label for="fullname">Meno a priezvisko:</label><br>
+            <input id="fullname" name="fullname" type="text" size="30"
+                   required placeholder="2-15 znakov, medzera, 3-20 znakov"><br><br>
+
+            <label for="address">Adresa doručenia:</label><br>
+            <input id="address" name="address" type="text" size="30"
+                   required placeholder="ulica, mesto, PSČ (bez medzery)"><br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Údaje o objednávke</legend>
+
+            <label for="pizza1">Pizza č. 1:</label>
+            <select id="pizza1" name="pizza1" required>
+                <option value="">-</option>
+                <option value="7.30">Funghi (7.30 €)</option>
+                <option value="8.40">Hawai (8.40 €)</option>
+                <option value="7.30">Prosciutto (7.30 €)</option>
+                <option value="8.70">Quattro Formagi (8.70 €)</option>
+                <option value="8.70">Tonno (8.70 €)</option>
+                <option value="7.29">Vegetariana (7.29 €)</option>
+            </select>
+
+
+            <label for="pizza1_qty">Počet kusov:</label>
+            <input id="pizza1_qty" name="pizza1_qty" type="range" min="1" max="5" value="1"><br><br>
+
+
+            <label for="pizza2">Pizza č. 2:</label>
+            <select id="pizza2" name="pizza2">
+                <option value="">-</option>
+                <option value="7.30">Funghi (7.30 €)</option>
+                <option value="8.40">Hawai (8.40 €)</option>
+                <option value="7.30">Prosciutto (7.30 €)</option>
+                <option value="8.70">Quattro Formagi (8.70 €)</option>
+                <option value="8.70">Tonno (8.70 €)</option>
+                <option value="7.29">Vegetariana (7.29 €)</option>
+            </select>
+
+
+            <label for="pizza2_qty">Počet kusov:</label>
+            <input id="pizza2_qty" name="pizza2_qty" type="range" min="1" max="5" value="1"><br><br>
+
+            <p>Spôsob platby:</p>
+
+            <label>
+                <input type="radio" name="payment" value="cash" required>
+                hotovosť
+            </label>
+
+            <label>
+                <input type="radio" name="payment" value="tickets">
+                stravné lístky
+            </label>
+
+            <label>
+                <input type="radio" name="payment" value="card">
+                kartou vopred
+            </label><br><br>
+
+            <label>
+                <input type="checkbox" name="sticks">
+                Pizza štangle s cesnakom (+4.50 €)
+            </label><br><br>
+        </fieldset>
+
+        <button type="submit">Odošli objednávku</button>
+
+    </form>
+</section>
+
+
+<aside>
+<h2>Aktuálne akcie</h2>
+<p><em>1,5L Coca-Cola zdarma</em><br>
+Pri objednávkach nad 20 &euro;</p>
+<p><em>Vegetariana</em><br>
+základ, syr, šampiňóny, artičoky, zelenina, cena: 330g - 6,29 &euro;</p>
+<p><em>Prosciutto Uovo</em><br>
+základ, syr, šunka, kukurica, vajíčko, cena: 330g - 6,29 &euro;</p>
+</aside>
+
+		</div>
+
+		<div class="col-xl-2">
+
+<div>
+	<p>Nájdete nás na:
+	<img src="obrazky/soc_siete.png" width="110" height="32" alt="soc" id="soc"></p>
+	<p>Máme špičkovú mobilnú appku
+	<img src="obrazky/mobil.png" width="80" height="147" alt="mobil" id="mobil"></p>
+</div>
+
+		</div>
+	</div>
+
+	<div class="row">
+		<div class="col-12">
+
+<footer>
+<p>vytvoril: <em>UWT team</em></p>
+</footer>
+
+		</div>
+	</div>
+
+</div>
+
+<script src="bootstrap/js/bootstrap.min.js"></script>
+
+</body>
+</html>
